@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+data/
+Outputs/tams_v2_outputs/*
+!Outputs/tams_v2_outputs/client_demo.html

@@ -1,4 +1,5 @@
 torch
+torchvision
 pandas
 numpy
 matplotlib
@@ -6,3 +7,18 @@ seaborn
 scikit-learn
 plotly
 opencv-python
+timm
+einops
+torchinfo
+rich
+ipywidgets
+imbalanced-learn
+yt-dlp
+Pillow
+onnx
+onnxscript
+notebook
+ipykernel
+fastapi
+python-multipart
+uvicorn
