@@ -1,6 +1,7 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+*-Copy*.ipynb
 .vscode/
 data/
 Outputs/tams_v2_outputs/*
